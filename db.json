@@ -1,0 +1,28 @@
+{
+  "ies": [
+    {
+      "id": "1",
+      "no_entidade": "Escola Exemplo",
+      "co_entidade": "12345678",
+      "co_uf": 25,
+      "sg_uf": "PB",
+      "no_uf": "Paraíba",
+      "co_municipio": 2506301,
+      "no_municipio": "Guarabira",
+      "nu_ano_censo": 2023,
+      "qt_mat_bas": 150,
+      "qt_mat_inf": 30,
+      "qt_mat_fund": 80,
+      "qt_mat_med": 40,
+      "qt_mat_prof": 0,
+      "qt_mat_eja": 0,
+      "qt_mat_esp": 5
+    }
+  ],
+  "ufs": [
+    { "co_uf": 25, "sg_uf": "PB", "no_uf": "Paraíba" }
+  ],
+  "municipios": [
+    { "co_municipio": 2506301, "no_municipio": "Guarabira", "co_uf": 25 }
+  ]
+}
