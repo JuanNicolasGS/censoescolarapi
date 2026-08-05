@@ -1,6 +1,7 @@
 {
   "instituicoesensino": [
     {
+      "id": 1,
       "no_entidade": "UNICORP CURSOS E CONSULTORIA EDUCACIONAL",
       "co_entidade": 25133683,
       "no_uf": "Paraíba",
@@ -15,15 +16,16 @@
       "nu_ano_censo": 2025,
       "no_regiao": "Nordeste",
       "co_regiao": 2,
-      "qt_mat_bas": 2853.0,
-      "qt_mat_inf": 0.0,
-      "qt_mat_fund": 0.0,
-      "qt_mat_med": 0.0,
-      "qt_mat_prof": 2853.0,
-      "qt_mat_eja": 0.0,
-      "qt_mat_esp": 20.0
+      "qt_mat_bas": 2853,
+      "qt_mat_inf": 0,
+      "qt_mat_fund": 0,
+      "qt_mat_med": 0,
+      "qt_mat_prof": 2853,
+      "qt_mat_eja": 0,
+      "qt_mat_esp": 20
     },
     {
+      "id": 2,
       "no_entidade": "IFPB - CAMPUS JOAO PESSOA",
       "co_entidade": 25096850,
       "no_uf": "Paraíba",
@@ -38,15 +40,16 @@
       "nu_ano_censo": 2025,
       "no_regiao": "Nordeste",
       "co_regiao": 2,
-      "qt_mat_bas": 1971.0,
-      "qt_mat_inf": 0.0,
-      "qt_mat_fund": 0.0,
-      "qt_mat_med": 1050.0,
-      "qt_mat_prof": 1971.0,
-      "qt_mat_eja": 72.0,
-      "qt_mat_esp": 85.0
+      "qt_mat_bas": 1971,
+      "qt_mat_inf": 0,
+      "qt_mat_fund": 0,
+      "qt_mat_med": 1050,
+      "qt_mat_prof": 1971,
+      "qt_mat_eja": 72,
+      "qt_mat_esp": 85
     },
     {
+      "id": 3,
       "no_entidade": "EM PROFESSORA ANAYDE BEIRIZ",
       "co_entidade": 25139401,
       "no_uf": "Paraíba",
@@ -61,15 +64,16 @@
       "nu_ano_censo": 2025,
       "no_regiao": "Nordeste",
       "co_regiao": 2,
-      "qt_mat_bas": 1922.0,
-      "qt_mat_inf": 193.0,
-      "qt_mat_fund": 1538.0,
-      "qt_mat_med": 0.0,
-      "qt_mat_prof": 0.0,
-      "qt_mat_eja": 191.0,
-      "qt_mat_esp": 148.0
+      "qt_mat_bas": 1922,
+      "qt_mat_inf": 193,
+      "qt_mat_fund": 1538,
+      "qt_mat_med": 0,
+      "qt_mat_prof": 0,
+      "qt_mat_eja": 191,
+      "qt_mat_esp": 148
     },
     {
+      "id": 4,
       "no_entidade": "CEEEA SESQUICENTENARIO",
       "co_entidade": 25092839,
       "no_uf": "Paraíba",
@@ -84,15 +88,16 @@
       "nu_ano_censo": 2025,
       "no_regiao": "Nordeste",
       "co_regiao": 2,
-      "qt_mat_bas": 1784.0,
-      "qt_mat_inf": 0.0,
-      "qt_mat_fund": 1144.0,
-      "qt_mat_med": 640.0,
-      "qt_mat_prof": 0.0,
-      "qt_mat_eja": 0.0,
-      "qt_mat_esp": 80.0
+      "qt_mat_bas": 1784,
+      "qt_mat_inf": 0,
+      "qt_mat_fund": 1144,
+      "qt_mat_med": 640,
+      "qt_mat_prof": 0,
+      "qt_mat_eja": 0,
+      "qt_mat_esp": 80
     },
     {
+      "id": 5,
       "no_entidade": "ISO COLEGIO E CURSOS",
       "co_entidade": 25129899,
       "no_uf": "Paraíba",
@@ -107,15 +112,16 @@
       "nu_ano_censo": 2025,
       "no_regiao": "Nordeste",
       "co_regiao": 2,
-      "qt_mat_bas": 1784.0,
-      "qt_mat_inf": 218.0,
-      "qt_mat_fund": 1137.0,
-      "qt_mat_med": 429.0,
-      "qt_mat_prof": 0.0,
-      "qt_mat_eja": 0.0,
-      "qt_mat_esp": 48.0
+      "qt_mat_bas": 1784,
+      "qt_mat_inf": 218,
+      "qt_mat_fund": 1137,
+      "qt_mat_med": 429,
+      "qt_mat_prof": 0,
+      "qt_mat_eja": 0,
+      "qt_mat_esp": 48
     },
     {
+      "id": 6,
       "no_entidade": "CENTRO PESSOENSE DE EDUCACAO LTDA - AMBIENTAL",
       "co_entidade": 25133500,
       "no_uf": "Paraíba",
@@ -130,15 +136,16 @@
       "nu_ano_censo": 2025,
       "no_regiao": "Nordeste",
       "co_regiao": 2,
-      "qt_mat_bas": 1776.0,
-      "qt_mat_inf": 237.0,
-      "qt_mat_fund": 1539.0,
-      "qt_mat_med": 0.0,
-      "qt_mat_prof": 0.0,
-      "qt_mat_eja": 0.0,
-      "qt_mat_esp": 67.0
+      "qt_mat_bas": 1776,
+      "qt_mat_inf": 237,
+      "qt_mat_fund": 1539,
+      "qt_mat_med": 0,
+      "qt_mat_prof": 0,
+      "qt_mat_eja": 0,
+      "qt_mat_esp": 67
     },
     {
+      "id": 7,
       "no_entidade": "COLEGIO MARISTA PIO X",
       "co_entidade": 25093088,
       "no_uf": "Paraíba",
@@ -153,15 +160,16 @@
       "nu_ano_censo": 2025,
       "no_regiao": "Nordeste",
       "co_regiao": 2,
-      "qt_mat_bas": 1766.0,
-      "qt_mat_inf": 248.0,
-      "qt_mat_fund": 1172.0,
-      "qt_mat_med": 346.0,
-      "qt_mat_prof": 283.0,
-      "qt_mat_eja": 0.0,
-      "qt_mat_esp": 77.0
+      "qt_mat_bas": 1766,
+      "qt_mat_inf": 248,
+      "qt_mat_fund": 1172,
+      "qt_mat_med": 346,
+      "qt_mat_prof": 283,
+      "qt_mat_eja": 0,
+      "qt_mat_esp": 77
     },
     {
+      "id": 8,
       "no_entidade": "COLEGIO WALFREDO SIQUEIRA LUNA",
       "co_entidade": 25071513,
       "no_uf": "Paraíba",
@@ -176,15 +184,16 @@
       "nu_ano_censo": 2025,
       "no_regiao": "Nordeste",
       "co_regiao": 2,
-      "qt_mat_bas": 1762.0,
-      "qt_mat_inf": 263.0,
-      "qt_mat_fund": 1323.0,
-      "qt_mat_med": 176.0,
-      "qt_mat_prof": 0.0,
-      "qt_mat_eja": 0.0,
-      "qt_mat_esp": 12.0
+      "qt_mat_bas": 1762,
+      "qt_mat_inf": 263,
+      "qt_mat_fund": 1323,
+      "qt_mat_med": 176,
+      "qt_mat_prof": 0,
+      "qt_mat_eja": 0,
+      "qt_mat_esp": 12
     },
     {
+      "id": 9,
       "no_entidade": "EM DOM HELDER CAMARA",
       "co_entidade": 25114875,
       "no_uf": "Paraíba",
@@ -199,15 +208,16 @@
       "nu_ano_censo": 2025,
       "no_regiao": "Nordeste",
       "co_regiao": 2,
-      "qt_mat_bas": 1636.0,
-      "qt_mat_inf": 0.0,
-      "qt_mat_fund": 1490.0,
-      "qt_mat_med": 0.0,
-      "qt_mat_prof": 0.0,
-      "qt_mat_eja": 146.0,
-      "qt_mat_esp": 123.0
+      "qt_mat_bas": 1636,
+      "qt_mat_inf": 0,
+      "qt_mat_fund": 1490,
+      "qt_mat_med": 0,
+      "qt_mat_prof": 0,
+      "qt_mat_eja": 146,
+      "qt_mat_esp": 123
     },
     {
+      "id": 10,
       "no_entidade": "CENTRO DE ENS FUND LUZIA MAIA",
       "co_entidade": 25001760,
       "no_uf": "Paraíba",
@@ -222,15 +232,16 @@
       "nu_ano_censo": 2025,
       "no_regiao": "Nordeste",
       "co_regiao": 2,
-      "qt_mat_bas": 1620.0,
-      "qt_mat_inf": 182.0,
-      "qt_mat_fund": 1438.0,
-      "qt_mat_med": 0.0,
-      "qt_mat_prof": 0.0,
-      "qt_mat_eja": 0.0,
-      "qt_mat_esp": 125.0
+      "qt_mat_bas": 1620,
+      "qt_mat_inf": 182,
+      "qt_mat_fund": 1438,
+      "qt_mat_med": 0,
+      "qt_mat_prof": 0,
+      "qt_mat_eja": 0,
+      "qt_mat_esp": 125
     },
     {
+      "id": 11,
       "no_entidade": "EM PROFESSOR AFONSO PEREIRA DA SILVA",
       "co_entidade": 25258940,
       "no_uf": "Paraíba",
@@ -245,15 +256,16 @@
       "nu_ano_censo": 2025,
       "no_regiao": "Nordeste",
       "co_regiao": 2,
-      "qt_mat_bas": 1528.0,
-      "qt_mat_inf": 0.0,
-      "qt_mat_fund": 1229.0,
-      "qt_mat_med": 0.0,
-      "qt_mat_prof": 0.0,
-      "qt_mat_eja": 299.0,
-      "qt_mat_esp": 133.0
+      "qt_mat_bas": 1528,
+      "qt_mat_inf": 0,
+      "qt_mat_fund": 1229,
+      "qt_mat_med": 0,
+      "qt_mat_prof": 0,
+      "qt_mat_eja": 299,
+      "qt_mat_esp": 133
     },
     {
+      "id": 12,
       "no_entidade": "EEEFM BARAO DO ABIAI",
       "co_entidade": 25100041,
       "no_uf": "Paraíba",
@@ -268,15 +280,16 @@
       "nu_ano_censo": 2025,
       "no_regiao": "Nordeste",
       "co_regiao": 2,
-      "qt_mat_bas": 1510.0,
-      "qt_mat_inf": 0.0,
-      "qt_mat_fund": 492.0,
-      "qt_mat_med": 673.0,
-      "qt_mat_prof": 0.0,
-      "qt_mat_eja": 345.0,
-      "qt_mat_esp": 74.0
+      "qt_mat_bas": 1510,
+      "qt_mat_inf": 0,
+      "qt_mat_fund": 492,
+      "qt_mat_med": 673,
+      "qt_mat_prof": 0,
+      "qt_mat_eja": 345,
+      "qt_mat_esp": 74
     },
     {
+      "id": 13,
       "no_entidade": "COLEGIO E CURSO EVOLUCAO",
       "co_entidade": 25097539,
       "no_uf": "Paraíba",
@@ -291,15 +304,16 @@
       "nu_ano_censo": 2025,
       "no_regiao": "Nordeste",
       "co_regiao": 2,
-      "qt_mat_bas": 1425.0,
-      "qt_mat_inf": 291.0,
-      "qt_mat_fund": 885.0,
-      "qt_mat_med": 249.0,
-      "qt_mat_prof": 0.0,
-      "qt_mat_eja": 0.0,
-      "qt_mat_esp": 28.0
+      "qt_mat_bas": 1425,
+      "qt_mat_inf": 291,
+      "qt_mat_fund": 885,
+      "qt_mat_med": 249,
+      "qt_mat_prof": 0,
+      "qt_mat_eja": 0,
+      "qt_mat_esp": 28
     },
     {
+      "id": 14,
       "no_entidade": "SELM SISTEMA DE ENSINO LAPISNAMAOLTDA",
       "co_entidade": 25126229,
       "no_uf": "Paraíba",
@@ -314,15 +328,16 @@
       "nu_ano_censo": 2025,
       "no_regiao": "Nordeste",
       "co_regiao": 2,
-      "qt_mat_bas": 1420.0,
-      "qt_mat_inf": 311.0,
-      "qt_mat_fund": 950.0,
-      "qt_mat_med": 159.0,
-      "qt_mat_prof": 0.0,
-      "qt_mat_eja": 0.0,
-      "qt_mat_esp": 22.0
+      "qt_mat_bas": 1420,
+      "qt_mat_inf": 311,
+      "qt_mat_fund": 950,
+      "qt_mat_med": 159,
+      "qt_mat_prof": 0,
+      "qt_mat_eja": 0,
+      "qt_mat_esp": 22
     },
     {
+      "id": 15,
       "no_entidade": "COLEGIO NOSSA SENHORA DE LOURDES",
       "co_entidade": 25073214,
       "no_uf": "Paraíba",
@@ -337,15 +352,16 @@
       "nu_ano_censo": 2025,
       "no_regiao": "Nordeste",
       "co_regiao": 2,
-      "qt_mat_bas": 1404.0,
-      "qt_mat_inf": 156.0,
-      "qt_mat_fund": 901.0,
-      "qt_mat_med": 324.0,
-      "qt_mat_prof": 23.0,
-      "qt_mat_eja": 0.0,
-      "qt_mat_esp": 60.0
+      "qt_mat_bas": 1404,
+      "qt_mat_inf": 156,
+      "qt_mat_fund": 901,
+      "qt_mat_med": 324,
+      "qt_mat_prof": 23,
+      "qt_mat_eja": 0,
+      "qt_mat_esp": 60
     },
     {
+      "id": 16,
       "no_entidade": "CENTRO PROFISSIONALIZANTE DEPUTADO ANTONIO CABRAL",
       "co_entidade": 25092871,
       "no_uf": "Paraíba",
@@ -360,15 +376,16 @@
       "nu_ano_censo": 2025,
       "no_regiao": "Nordeste",
       "co_regiao": 2,
-      "qt_mat_bas": 1397.0,
-      "qt_mat_inf": 0.0,
-      "qt_mat_fund": 213.0,
-      "qt_mat_med": 1101.0,
-      "qt_mat_prof": 191.0,
-      "qt_mat_eja": 83.0,
-      "qt_mat_esp": 54.0
+      "qt_mat_bas": 1397,
+      "qt_mat_inf": 0,
+      "qt_mat_fund": 213,
+      "qt_mat_med": 1101,
+      "qt_mat_prof": 191,
+      "qt_mat_eja": 83,
+      "qt_mat_esp": 54
     },
     {
+      "id": 17,
       "no_entidade": "COLEGIO MOTIVA LTDA - EPP",
       "co_entidade": 25117955,
       "no_uf": "Paraíba",
@@ -383,15 +400,16 @@
       "nu_ano_censo": 2025,
       "no_regiao": "Nordeste",
       "co_regiao": 2,
-      "qt_mat_bas": 1385.0,
-      "qt_mat_inf": 0.0,
-      "qt_mat_fund": 1376.0,
-      "qt_mat_med": 9.0,
-      "qt_mat_prof": 0.0,
-      "qt_mat_eja": 0.0,
-      "qt_mat_esp": 17.0
+      "qt_mat_bas": 1385,
+      "qt_mat_inf": 0,
+      "qt_mat_fund": 1376,
+      "qt_mat_med": 9,
+      "qt_mat_prof": 0,
+      "qt_mat_eja": 0,
+      "qt_mat_esp": 17
     },
     {
+      "id": 18,
       "no_entidade": "EM QUILOMBOLA PROFESSORA ANTONIA DO SOCORRO SILVA MACHADO",
       "co_entidade": 25095463,
       "no_uf": "Paraíba",
@@ -406,15 +424,16 @@
       "nu_ano_censo": 2025,
       "no_regiao": "Nordeste",
       "co_regiao": 2,
-      "qt_mat_bas": 1371.0,
-      "qt_mat_inf": 30.0,
-      "qt_mat_fund": 1187.0,
-      "qt_mat_med": 0.0,
-      "qt_mat_prof": 0.0,
-      "qt_mat_eja": 154.0,
-      "qt_mat_esp": 67.0
+      "qt_mat_bas": 1371,
+      "qt_mat_inf": 30,
+      "qt_mat_fund": 1187,
+      "qt_mat_med": 0,
+      "qt_mat_prof": 0,
+      "qt_mat_eja": 154,
+      "qt_mat_esp": 67
     },
     {
+      "id": 19,
       "no_entidade": "COLEGIO INA",
       "co_entidade": 25119826,
       "no_uf": "Paraíba",
@@ -429,15 +448,16 @@
       "nu_ano_censo": 2025,
       "no_regiao": "Nordeste",
       "co_regiao": 2,
-      "qt_mat_bas": 1341.0,
-      "qt_mat_inf": 171.0,
-      "qt_mat_fund": 986.0,
-      "qt_mat_med": 184.0,
-      "qt_mat_prof": 0.0,
-      "qt_mat_eja": 0.0,
-      "qt_mat_esp": 17.0
+      "qt_mat_bas": 1341,
+      "qt_mat_inf": 171,
+      "qt_mat_fund": 986,
+      "qt_mat_med": 184,
+      "qt_mat_prof": 0,
+      "qt_mat_eja": 0,
+      "qt_mat_esp": 17
     },
     {
+      "id": 20,
       "no_entidade": "ECI MONSENHOR MANOEL VIEIRA",
       "co_entidade": 25020935,
       "no_uf": "Paraíba",
@@ -452,15 +472,16 @@
       "nu_ano_censo": 2025,
       "no_regiao": "Nordeste",
       "co_regiao": 2,
-      "qt_mat_bas": 1329.0,
-      "qt_mat_inf": 0.0,
-      "qt_mat_fund": 0.0,
-      "qt_mat_med": 640.0,
-      "qt_mat_prof": 0.0,
-      "qt_mat_eja": 689.0,
-      "qt_mat_esp": 29.0
+      "qt_mat_bas": 1329,
+      "qt_mat_inf": 0,
+      "qt_mat_fund": 0,
+      "qt_mat_med": 640,
+      "qt_mat_prof": 0,
+      "qt_mat_eja": 689,
+      "qt_mat_esp": 29
     },
     {
+      "id": 21,
       "no_entidade": "COLEGIO NOSSA SRª DE LOURDES",
       "co_entidade": 25007556,
       "no_uf": "Paraíba",
@@ -475,15 +496,16 @@
       "nu_ano_censo": 2025,
       "no_regiao": "Nordeste",
       "co_regiao": 2,
-      "qt_mat_bas": 1291.0,
-      "qt_mat_inf": 219.0,
-      "qt_mat_fund": 715.0,
-      "qt_mat_med": 357.0,
-      "qt_mat_prof": 241.0,
-      "qt_mat_eja": 0.0,
-      "qt_mat_esp": 65.0
+      "qt_mat_bas": 1291,
+      "qt_mat_inf": 219,
+      "qt_mat_fund": 715,
+      "qt_mat_med": 357,
+      "qt_mat_prof": 241,
+      "qt_mat_eja": 0,
+      "qt_mat_esp": 65
     },
     {
+      "id": 22,
       "no_entidade": "EEEM PADRE EMIDIO VIANA CORREIA",
       "co_entidade": 25072692,
       "no_uf": "Paraíba",
@@ -498,15 +520,16 @@
       "nu_ano_censo": 2025,
       "no_regiao": "Nordeste",
       "co_regiao": 2,
-      "qt_mat_bas": 1284.0,
-      "qt_mat_inf": 0.0,
-      "qt_mat_fund": 0.0,
-      "qt_mat_med": 811.0,
-      "qt_mat_prof": 79.0,
-      "qt_mat_eja": 473.0,
-      "qt_mat_esp": 28.0
+      "qt_mat_bas": 1284,
+      "qt_mat_inf": 0,
+      "qt_mat_fund": 0,
+      "qt_mat_med": 811,
+      "qt_mat_prof": 79,
+      "qt_mat_eja": 473,
+      "qt_mat_esp": 28
     },
     {
+      "id": 23,
       "no_entidade": "COLEGIO VILA LTDA",
       "co_entidade": 25133012,
       "no_uf": "Paraíba",
@@ -521,15 +544,16 @@
       "nu_ano_censo": 2025,
       "no_regiao": "Nordeste",
       "co_regiao": 2,
-      "qt_mat_bas": 1275.0,
-      "qt_mat_inf": 138.0,
-      "qt_mat_fund": 887.0,
-      "qt_mat_med": 250.0,
-      "qt_mat_prof": 0.0,
-      "qt_mat_eja": 0.0,
-      "qt_mat_esp": 23.0
+      "qt_mat_bas": 1275,
+      "qt_mat_inf": 138,
+      "qt_mat_fund": 887,
+      "qt_mat_med": 250,
+      "qt_mat_prof": 0,
+      "qt_mat_eja": 0,
+      "qt_mat_esp": 23
     },
     {
+      "id": 24,
       "no_entidade": "ISO COLEGIO E CURSOS - UNIDADE SUL",
       "co_entidade": 25133748,
       "no_uf": "Paraíba",
@@ -544,15 +568,16 @@
       "nu_ano_censo": 2025,
       "no_regiao": "Nordeste",
       "co_regiao": 2,
-      "qt_mat_bas": 1272.0,
-      "qt_mat_inf": 109.0,
-      "qt_mat_fund": 686.0,
-      "qt_mat_med": 477.0,
-      "qt_mat_prof": 0.0,
-      "qt_mat_eja": 0.0,
-      "qt_mat_esp": 37.0
+      "qt_mat_bas": 1272,
+      "qt_mat_inf": 109,
+      "qt_mat_fund": 686,
+      "qt_mat_med": 477,
+      "qt_mat_prof": 0,
+      "qt_mat_eja": 0,
+      "qt_mat_esp": 37
     },
     {
+      "id": 25,
       "no_entidade": "EMEIEF DR JARQUES LUCIO DA SILVA",
       "co_entidade": 25003984,
       "no_uf": "Paraíba",
@@ -567,15 +592,16 @@
       "nu_ano_censo": 2025,
       "no_regiao": "Nordeste",
       "co_regiao": 2,
-      "qt_mat_bas": 1271.0,
-      "qt_mat_inf": 0.0,
-      "qt_mat_fund": 443.0,
-      "qt_mat_med": 0.0,
-      "qt_mat_prof": 0.0,
-      "qt_mat_eja": 828.0,
-      "qt_mat_esp": 24.0
+      "qt_mat_bas": 1271,
+      "qt_mat_inf": 0,
+      "qt_mat_fund": 443,
+      "qt_mat_med": 0,
+      "qt_mat_prof": 0,
+      "qt_mat_eja": 828,
+      "qt_mat_esp": 24
     },
     {
+      "id": 26,
       "no_entidade": "EM ANTENOR NAVARRO",
       "co_entidade": 25095455,
       "no_uf": "Paraíba",
@@ -590,15 +616,16 @@
       "nu_ano_censo": 2025,
       "no_regiao": "Nordeste",
       "co_regiao": 2,
-      "qt_mat_bas": 1232.0,
-      "qt_mat_inf": 0.0,
-      "qt_mat_fund": 1232.0,
-      "qt_mat_med": 0.0,
-      "qt_mat_prof": 0.0,
-      "qt_mat_eja": 0.0,
-      "qt_mat_esp": 81.0
+      "qt_mat_bas": 1232,
+      "qt_mat_inf": 0,
+      "qt_mat_fund": 1232,
+      "qt_mat_med": 0,
+      "qt_mat_prof": 0,
+      "qt_mat_eja": 0,
+      "qt_mat_esp": 81
     },
     {
+      "id": 27,
       "no_entidade": "IFPB - CAMPUS CAMPINA GRANDE",
       "co_entidade": 25137409,
       "no_uf": "Paraíba",
@@ -613,15 +640,16 @@
       "nu_ano_censo": 2025,
       "no_regiao": "Nordeste",
       "co_regiao": 2,
-      "qt_mat_bas": 1221.0,
-      "qt_mat_inf": 0.0,
-      "qt_mat_fund": 0.0,
-      "qt_mat_med": 1105.0,
-      "qt_mat_prof": 1221.0,
-      "qt_mat_eja": 27.0,
-      "qt_mat_esp": 28.0
+      "qt_mat_bas": 1221,
+      "qt_mat_inf": 0,
+      "qt_mat_fund": 0,
+      "qt_mat_med": 1105,
+      "qt_mat_prof": 1221,
+      "qt_mat_eja": 27,
+      "qt_mat_esp": 28
     },
     {
+      "id": 28,
       "no_entidade": "EM DOM MARCELO PINTO CARVALHEIRA",
       "co_entidade": 25120484,
       "no_uf": "Paraíba",
@@ -636,15 +664,16 @@
       "nu_ano_censo": 2025,
       "no_regiao": "Nordeste",
       "co_regiao": 2,
-      "qt_mat_bas": 1221.0,
-      "qt_mat_inf": 260.0,
-      "qt_mat_fund": 961.0,
-      "qt_mat_med": 0.0,
-      "qt_mat_prof": 0.0,
-      "qt_mat_eja": 0.0,
-      "qt_mat_esp": 120.0
+      "qt_mat_bas": 1221,
+      "qt_mat_inf": 260,
+      "qt_mat_fund": 961,
+      "qt_mat_med": 0,
+      "qt_mat_prof": 0,
+      "qt_mat_eja": 0,
+      "qt_mat_esp": 120
     },
     {
+      "id": 29,
       "no_entidade": "EMEF ANTONIO VITAL DO REGO",
       "co_entidade": 25110888,
       "no_uf": "Paraíba",
@@ -659,15 +688,16 @@
       "nu_ano_censo": 2025,
       "no_regiao": "Nordeste",
       "co_regiao": 2,
-      "qt_mat_bas": 1218.0,
-      "qt_mat_inf": 0.0,
-      "qt_mat_fund": 934.0,
-      "qt_mat_med": 0.0,
-      "qt_mat_prof": 0.0,
-      "qt_mat_eja": 284.0,
-      "qt_mat_esp": 110.0
+      "qt_mat_bas": 1218,
+      "qt_mat_inf": 0,
+      "qt_mat_fund": 934,
+      "qt_mat_med": 0,
+      "qt_mat_prof": 0,
+      "qt_mat_eja": 284,
+      "qt_mat_esp": 110
     },
     {
+      "id": 30,
       "no_entidade": "EMEF ESCRITORA LOURDES RAMALHO",
       "co_entidade": 25131338,
       "no_uf": "Paraíba",
@@ -682,13 +712,174 @@
       "nu_ano_censo": 2025,
       "no_regiao": "Nordeste",
       "co_regiao": 2,
-      "qt_mat_bas": 1218.0,
-      "qt_mat_inf": 0.0,
-      "qt_mat_fund": 1122.0,
-      "qt_mat_med": 0.0,
-      "qt_mat_prof": 0.0,
-      "qt_mat_eja": 96.0,
-      "qt_mat_esp": 211.0
+      "qt_mat_bas": 1218,
+      "qt_mat_inf": 0,
+      "qt_mat_fund": 1122,
+      "qt_mat_med": 0,
+      "qt_mat_prof": 0,
+      "qt_mat_eja": 96,
+      "qt_mat_esp": 211
+    },
+    {
+      "id": 31,
+      "no_entidade": "Escola Municipal José de Alencar",
+      "co_entidade": "25999999",
+      "no_uf": "Paraíba",
+      "sg_uf": "PB",
+      "co_uf": 25,
+      "no_municipio": "Guarabira",
+      "co_municipio": "2506301",
+      "no_mesorregiao": "Agreste Paraibano",
+      "co_mesorregiao": "3",
+      "no_microrregiao": "Guarabira",
+      "co_microrregiao": "14",
+      "nu_ano_censo": "2025",
+      "no_regiao": "Nordeste",
+      "co_regiao": "2",
+      "qt_mat_bas": "850",
+      "qt_mat_inf": "180",
+      "qt_mat_fund": "520",
+      "qt_mat_med": "150",
+      "qt_mat_prof": "45",
+      "qt_mat_eja": "30",
+      "qt_mat_esp": "15"
+    }
+  ],
+  "ufs": [
+    {
+      "co_uf": 11,
+      "sg_uf": "RO",
+      "no_uf": "Rondônia"
+    },
+    {
+      "co_uf": 12,
+      "sg_uf": "AC",
+      "no_uf": "Acre"
+    },
+    {
+      "co_uf": 13,
+      "sg_uf": "AM",
+      "no_uf": "Amazonas"
+    },
+    {
+      "co_uf": 14,
+      "sg_uf": "RR",
+      "no_uf": "Roraima"
+    },
+    {
+      "co_uf": 15,
+      "sg_uf": "PA",
+      "no_uf": "Pará"
+    },
+    {
+      "co_uf": 16,
+      "sg_uf": "AP",
+      "no_uf": "Amapá"
+    },
+    {
+      "co_uf": 17,
+      "sg_uf": "TO",
+      "no_uf": "Tocantins"
+    },
+    {
+      "co_uf": 21,
+      "sg_uf": "MA",
+      "no_uf": "Maranhão"
+    },
+    {
+      "co_uf": 22,
+      "sg_uf": "PI",
+      "no_uf": "Piauí"
+    },
+    {
+      "co_uf": 23,
+      "sg_uf": "CE",
+      "no_uf": "Ceará"
+    },
+    {
+      "co_uf": 24,
+      "sg_uf": "RN",
+      "no_uf": "Rio Grande do Norte"
+    },
+    {
+      "co_uf": 25,
+      "sg_uf": "PB",
+      "no_uf": "Paraíba"
+    },
+    {
+      "co_uf": 26,
+      "sg_uf": "PE",
+      "no_uf": "Pernambuco"
+    },
+    {
+      "co_uf": 27,
+      "sg_uf": "AL",
+      "no_uf": "Alagoas"
+    },
+    {
+      "co_uf": 28,
+      "sg_uf": "SE",
+      "no_uf": "Sergipe"
+    },
+    {
+      "co_uf": 29,
+      "sg_uf": "BA",
+      "no_uf": "Bahia"
+    },
+    {
+      "co_uf": 31,
+      "sg_uf": "MG",
+      "no_uf": "Minas Gerais"
+    },
+    {
+      "co_uf": 32,
+      "sg_uf": "ES",
+      "no_uf": "Espírito Santo"
+    },
+    {
+      "co_uf": 33,
+      "sg_uf": "RJ",
+      "no_uf": "Rio de Janeiro"
+    },
+    {
+      "co_uf": 35,
+      "sg_uf": "SP",
+      "no_uf": "São Paulo"
+    },
+    {
+      "co_uf": 41,
+      "sg_uf": "PR",
+      "no_uf": "Paraná"
+    },
+    {
+      "co_uf": 42,
+      "sg_uf": "SC",
+      "no_uf": "Santa Catarina"
+    },
+    {
+      "co_uf": 43,
+      "sg_uf": "RS",
+      "no_uf": "Rio Grande do Sul"
+    },
+    {
+      "co_uf": 50,
+      "sg_uf": "MS",
+      "no_uf": "Mato Grosso do Sul"
+    },
+    {
+      "co_uf": 51,
+      "sg_uf": "MT",
+      "no_uf": "Mato Grosso"
+    },
+    {
+      "co_uf": 52,
+      "sg_uf": "GO",
+      "no_uf": "Goiás"
+    },
+    {
+      "co_uf": 53,
+      "sg_uf": "DF",
+      "no_uf": "Distrito Federal"
     }
   ]
 }
